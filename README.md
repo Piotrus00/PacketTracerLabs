@@ -19,8 +19,11 @@ A collection of Cisco Packet Tracer laboratory exercises designed to build and t
 - **Lab13-STP**: Explore the Spanning Tree Protocol.
 - **Lab14-EtherChannel**: Configure EtherChannel for link aggregation.
 - **Lab15-Port Security**: Implement port security on switches.
+- **Lab16-ACL**: Implement ACLs on routers.
+- **Lab17-NAT**: Work on static, dynamic NAT and PAT.
+- **Lab18-IPv6**: Configuring IPv6 connection with statics routes and OSPF.
+- **Lab19-Syslog**: Syslog Testing.
+
 - **additional**: Extra resources or labs.
 
 ---
-
-*Designed for CCNA and networking students using the Cisco Packet Tracer simulator.*
