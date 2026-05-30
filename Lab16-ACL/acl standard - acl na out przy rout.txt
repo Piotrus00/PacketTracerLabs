@@ -1,0 +1,6 @@
+acl standard - acl na out przy router 1 blokujaca możliwość pingowania na r2
+acl extended_1 - acl out router 1 blokuje telnet i pingowanie na r2 z pozostałych sieci poza 10.0.1.0 który może się laczyc z telnetem + komputery z pozostałych sieci mogą pingowac się nawzajem
+
+acl extended_2 - to samo co _1 ale osiagniete w inny sposób
+
+acl_named - Permit Telnet from PC1 to R2. Telnet to R2 must be denied for all other PCs in the network. Permit ping from PC2 to R2. Ping to R2 must be denied for all other PCs in the network. All other connectivity must be maintained.
